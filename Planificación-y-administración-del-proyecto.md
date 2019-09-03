@@ -1,4 +1,4 @@
-# Lista de historias de usuario:
+## Lista de historias de usuario:
 1-Yo como usuario quiero ver una interfaz gráfica que muestre series y películas
 
 2-Yo como usuario quiero utilizar la paginación tradicional
