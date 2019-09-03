@@ -1,0 +1,6 @@
+En los últimos años, la intromisión del internet en nuestra vida cotidiana ha causado que dependamos de este para nuestras actividades, tanto laborales, sociales, familiares y de entretenimiento. Un ejemplo evidente de este último es la utilización de diversas plataformas online para visualizar series y películas. Estas plataformas prescinden de los medios físicos utilizados anteriormente para la distribución de este material(como los DVD's o VHS) para sustituirlos por medios digitales de streaming. 
+
+Los usuarios de estas plataformas esperan que les provea de un gran catálogo de series y películas a escoger, pero además que se incluya información referente a estas, tales como género, sinopsis y/o resumen, capítulos ordenados,completos y al día(en el caso de las series) y toda la información que pueda ser de su interés.
+
+Estas plataformas se han vuelto muy populares como medio de entretenimiento, lo que demanda activamente que sean programadas adecuadamente, por esto, en el curso CE 1104 de la carrera de Ingeniería en Computadores impartida en Instituto Tecnológico de Costa Rica, fue asignado el desarrollo de una plataforma de visualización de tráilers de películas y series denomindada TECflix, la cual posee una serie de características que simulan las plataformas de streaming
+
