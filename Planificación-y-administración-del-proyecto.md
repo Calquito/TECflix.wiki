@@ -15,4 +15,6 @@
 
 ##Distribución de historias de usuario por criticalidad
 
+![TECflix](https://github.com/Calquito/TECflix/blob/master/criticalidad.png)
+
 
