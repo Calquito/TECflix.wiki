@@ -1,0 +1,1 @@
+Debido al tiempo disponible, se debió ajustar la ventana para mostrar una cantidad fija de elementos en un tamaño fijo, por lo que la funcionalidad de zoom no funciona correctamente
