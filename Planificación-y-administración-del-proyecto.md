@@ -13,7 +13,7 @@
 
 7-Yo como usuario quiero ver la memoria utilizada con y sin paginación
 
-# Distribución de historias de usuario por criticalidad
+## Distribución de historias de usuario por criticalidad
 
 ![TECflix](https://github.com/Calquito/TECflix/blob/master/criticalidad.png)
 
