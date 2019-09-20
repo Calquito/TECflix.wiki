@@ -1,0 +1,1 @@
+Lista simplemente enlazada: En el modo de no paginación, se utilizan listas simplemente enlazadas, ya que se requiere cargar todo el dataset
