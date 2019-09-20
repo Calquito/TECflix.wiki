@@ -12,3 +12,7 @@
 6-Yo como usuario quiero ver un paginador al estar en modo de paginación tradicional
 
 7-Yo como usuario quiero ver la memoria utilizada con y sin paginación
+
+##Distribución de historias de usuario por criticalidad
+
+
